@@ -1,0 +1,117 @@
+{
+  "file_name": "1919_sim_great-britain-board-of-trade-board-of-trade-journal_1919-07-31_103_supplement.pdf",
+  "num_pages": 9,
+  "total_token_count": 18797,
+  "total_chunks": 80,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1463,
+        2415
+      ],
+      "token_count": 782,
+      "num_chunks": 18,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1486,
+        2423
+      ],
+      "token_count": 3255,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1463,
+        2423
+      ],
+      "token_count": 2829,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1486,
+        2424
+      ],
+      "token_count": 2918,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1463,
+        2424
+      ],
+      "token_count": 2695,
+      "num_chunks": 4,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1486,
+        2420
+      ],
+      "token_count": 2973,
+      "num_chunks": 5,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1463,
+        2419
+      ],
+      "token_count": 1870,
+      "num_chunks": 7,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1486,
+        2400
+      ],
+      "token_count": 1446,
+      "num_chunks": 24,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1428,
+        2400
+      ],
+      "token_count": 29,
+      "num_chunks": 0,
+      "num_images": 0
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "file_name": "1923_sim_great-britain-board-of-trade-board-of-trade-journal_1923-12-27_111_1413.pdf",
+  "num_pages": 17,
+  "total_token_count": 59007,
+  "total_chunks": 568,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1413,
+        2200
+      ],
+      "token_count": 2931,
+      "num_chunks": 10,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1399,
+        2200
+      ],
+      "token_count": 3602,
+      "num_chunks": 36,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1398,
+        2200
+      ],
+      "token_count": 2449,
+      "num_chunks": 26,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1400,
+        2200
+      ],
+      "token_count": 2072,
+      "num_chunks": 14,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1399,
+        2200
+      ],
+      "token_count": 2471,
+      "num_chunks": 25,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1401,
+        2200
+      ],
+      "token_count": 2862,
+      "num_chunks": 32,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1401,
+        2200
+      ],
+      "token_count": 2888,
+      "num_chunks": 31,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1400,
+        2200
+      ],
+      "token_count": 2947,
+      "num_chunks": 34,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1399,
+        2200
+      ],
+      "token_count": 5363,
+      "num_chunks": 70,
+      "num_images": 0
+    },
+    {
+      "page_num": 9,
+      "page_box": [
+        0,
+        0,
+        1399,
+        2200
+      ],
+      "token_count": 3513,
+      "num_chunks": 42,
+      "num_images": 0
+    },
+    {
+      "page_num": 10,
+      "page_box": [
+        0,
+        0,
+        1398,
+        2200
+      ],
+      "token_count": 3757,
+      "num_chunks": 36,
+      "num_images": 0
+    },
+    {
+      "page_num": 11,
+      "page_box": [
+        0,
+        0,
+        1402,
+        2200
+      ],
+      "token_count": 4406,
+      "num_chunks": 32,
+      "num_images": 0
+    },
+    {
+      "page_num": 12,
+      "page_box": [
+        0,
+        0,
+        1402,
+        2200
+      ],
+      "token_count": 3046,
+      "num_chunks": 39,
+      "num_images": 0
+    },
+    {
+      "page_num": 13,
+      "page_box": [
+        0,
+        0,
+        1401,
+        2200
+      ],
+      "token_count": 2993,
+      "num_chunks": 35,
+      "num_images": 0
+    },
+    {
+      "page_num": 14,
+      "page_box": [
+        0,
+        0,
+        1401,
+        2200
+      ],
+      "token_count": 3700,
+      "num_chunks": 30,
+      "num_images": 0
+    },
+    {
+      "page_num": 15,
+      "page_box": [
+        0,
+        0,
+        1415,
+        2200
+      ],
+      "token_count": 9474,
+      "num_chunks": 62,
+      "num_images": 0
+    },
+    {
+      "page_num": 16,
+      "page_box": [
+        0,
+        0,
+        1415,
+        2200
+      ],
+      "token_count": 533,
+      "num_chunks": 14,
+      "num_images": 0
+    }
+  ]
+}

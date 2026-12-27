@@ -1,0 +1,117 @@
+{
+  "file_name": "1928_sim_great-britain-board-of-trade-board-of-trade-journal_1928_120_index.pdf",
+  "num_pages": 9,
+  "total_token_count": 39702,
+  "total_chunks": 333,
+  "total_images": 0,
+  "pages": [
+    {
+      "page_num": 0,
+      "page_box": [
+        0,
+        0,
+        1409,
+        2200
+      ],
+      "token_count": 3876,
+      "num_chunks": 17,
+      "num_images": 0
+    },
+    {
+      "page_num": 1,
+      "page_box": [
+        0,
+        0,
+        1409,
+        2200
+      ],
+      "token_count": 3876,
+      "num_chunks": 17,
+      "num_images": 0
+    },
+    {
+      "page_num": 2,
+      "page_box": [
+        0,
+        0,
+        1409,
+        2200
+      ],
+      "token_count": 6797,
+      "num_chunks": 87,
+      "num_images": 0
+    },
+    {
+      "page_num": 3,
+      "page_box": [
+        0,
+        0,
+        1411,
+        2200
+      ],
+      "token_count": 7870,
+      "num_chunks": 60,
+      "num_images": 0
+    },
+    {
+      "page_num": 4,
+      "page_box": [
+        0,
+        0,
+        1411,
+        2200
+      ],
+      "token_count": 7190,
+      "num_chunks": 81,
+      "num_images": 0
+    },
+    {
+      "page_num": 5,
+      "page_box": [
+        0,
+        0,
+        1420,
+        2200
+      ],
+      "token_count": 5241,
+      "num_chunks": 9,
+      "num_images": 0
+    },
+    {
+      "page_num": 6,
+      "page_box": [
+        0,
+        0,
+        1420,
+        2200
+      ],
+      "token_count": 2649,
+      "num_chunks": 45,
+      "num_images": 0
+    },
+    {
+      "page_num": 7,
+      "page_box": [
+        0,
+        0,
+        1426,
+        2200
+      ],
+      "token_count": 2169,
+      "num_chunks": 16,
+      "num_images": 0
+    },
+    {
+      "page_num": 8,
+      "page_box": [
+        0,
+        0,
+        1426,
+        2200
+      ],
+      "token_count": 34,
+      "num_chunks": 1,
+      "num_images": 0
+    }
+  ]
+}
