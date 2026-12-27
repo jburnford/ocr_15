@@ -9,8 +9,9 @@ and colonial reports and commercial intelligence; it was monthly from July 1886 
 This is raw OCR, uncorrected, as the model produced it. It is a data repository: research projects cite and display
 passages from these files. The landing page for all the OCR repositories is [jimclifford.ca/ocr](https://jimclifford.ca/ocr/).
 
-**The collection grows.** 47 issues of 1904–1930 have not been read yet (most in 1910, 1915, 1925 and 1929:
-five each), and issues printed after 1930 are left out for now. Missing issues are added in later releases, and
+**The collection grows.** Not yet read: the first issue of most volumes, 1886–1920 (January and July to 1899, the
+first issue of each quarter from 1900; 104 issues, whose scans were fetched separately), 47 other issues of 1904–1930,
+and 14 bound volumes scanned by the University of Illinois. Issues printed after 1930 are left out for now. Missing issues are added in later releases, and
 later years as the US public-domain date moves (see *Licence*); each release's DOI fixes the set it holds (see *Releases*). A release only adds issues:
 files already published do not change.
 
